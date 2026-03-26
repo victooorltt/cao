@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Inter Normal */
+@font-face {
+  font-family: 'Inter';
+  /* Ruta relativa desde index.css hacia assets */
+  src: url('/assets/fonts/inter.woff2') format('woff2');
+  font-weight: 100 700; 
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Italic */
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/Inter-Italic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* Opcional: Forzar Inter como base para evitar dudas */
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+}
